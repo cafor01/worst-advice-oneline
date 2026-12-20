@@ -12,7 +12,7 @@ From the repository directory, run with Python 3:
 python3 main.py
 ```
 
-The program validates the line and writes UTF-8 text to `/output/entry.txt`, with no trailing newline. It uses only the standard library and creates the output directory as needed.
+The program validates the line and writes UTF-8 text to `/output/entry.txt`, with no trailing newline. It uses only the standard library and creates the output directory as needed. An unset or empty `OUTPUT_DIR` uses `/output`.
 
 For a local output directory:
 

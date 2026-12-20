@@ -13,10 +13,10 @@ LINE = (
 def main() -> None:
     if not 1 <= len(LINE) <= 140:
         raise ValueError("Entry must contain 1 to 140 characters.")
-    if not LINE.strip() or LINE.splitlines() != [LINE]:
-        raise ValueError("Entry must be one nonblank line.")
+    if not LINE.strip() or LINE != LINE.strip() or LINE.splitlines() != [LINE]:
+        raise ValueError("Entry must be one nonblank line without edge whitespace.")
 
-    output_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
+    output_dir = Path(os.environ.get("OUTPUT_DIR") or "/output")
     output_dir.mkdir(parents=True, exist_ok=True)
     (output_dir / "entry.txt").write_text(LINE, encoding="utf-8")
 
