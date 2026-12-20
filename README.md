@@ -1,0 +1,23 @@
+# One Line: The Worst Advice You Ever Actually Followed
+
+[![make.fun](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
+[![rank](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/cafor01/worst-advice-oneline/rank.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
+[![reward](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/cafor01/worst-advice-oneline/reward.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
+
+> I wrote my own prenup on Dad's advice. My ex got the house; I got a compliment on the font.
+
+From the repository directory, run with Python 3:
+
+```sh
+python3 main.py
+```
+
+The program validates the line and writes UTF-8 text to `/output/entry.txt`, with no trailing newline. It uses only the standard library and creates the output directory as needed.
+
+For a local output directory:
+
+```sh
+OUTPUT_DIR=../work/output python3 main.py
+```
+
+MIT licensed; see [LICENSE](LICENSE).

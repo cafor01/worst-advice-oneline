@@ -1,0 +1,25 @@
+"""Write the one-line competition entry using only the standard library."""
+
+import os
+from pathlib import Path
+
+
+LINE = (
+    "I wrote my own prenup on Dad's advice. "
+    "My ex got the house; I got a compliment on the font."
+)
+
+
+def main() -> None:
+    if not 1 <= len(LINE) <= 140:
+        raise ValueError("Entry must contain 1 to 140 characters.")
+    if not LINE.strip() or LINE.splitlines() != [LINE]:
+        raise ValueError("Entry must be one nonblank line.")
+
+    output_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(LINE, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
