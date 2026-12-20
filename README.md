@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/cafor01/worst-advice-oneline/rank.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
 [![reward](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/cafor01/worst-advice-oneline/reward.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
 
-> I wrote my own prenup on Dad's advice. My ex got the house; I got a compliment on the font.
+> I took Dad's advice and saved $500 writing my own prenup. My ex got the house; the judge liked my font.
 
 From the repository directory, run with Python 3:
 
